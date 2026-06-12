@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Rock Paper Scissors</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+</head>
+<body>
+    <header class="header">
+        <h1 class="title">Rock Paper Scissors</h1>
+    </header>
+    <main class="main">
+        <div class="scoreboard"></div>
+        <h2 class="score-info" id="scoreInfo">Choose your move!</h2>
+        <h3 class="scoreMsg" id="scoreMsg">First to 5 Wins!</h3>
+        <div class="scores-container">
+            <div class="score-box">
+                <div class="sign" id="playerSign">❔</div>
+                <div class="score" id="playerScore">Player: 0</div>
+            </div>
+            <div class="score-box">
+                <div class="sign" id="computerSign">❔</div>
+                <div class="score" id="computerScore">Computer: 0</div>
+            </div>
+        </div>
+
+        <div class="button">
+            <button class="btn btn-square" id="rockBtn">
+                <div class="sign">✊</div>
+            </button>
+            <button class="btn btn-square" id="paperBtn">
+                <div class="sign">✋</div>
+            </button>
+            <button class="btn btn-square" id="scissorsBtn">
+                <div class="sign">✌️</div>
+            </button>
+        </div>
+    </main>
+    <footer class="footer">
+        <p>Created by <a href="https://github.com/N0Xzyzy" target="_blank">N0Xzyzy</a></p>
+    </footer>
+    <div class="modal" id="endgameModal">
+      <p class="modal-title" id="endgameMsg"></p>
+      <button class="btn btn-restart" id="restartBtn">Play again</button>
+    </div>
+    <div class="overlay" id="overlay"></div>
+ <script src="script.js"></script>
+</body>
+</html>
